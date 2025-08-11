@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .animate-slideDown {
+    animation: slideDown 0.3s ease-in-out;
+  }
+
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-10%);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+.recipe-card {
+  @apply bg-white rounded-tr-[40px] lg:w-[446px] h-[500px] md:h-[523px] px-[46px] py-12 rounded-[2rem] relative shadow-lg;
+}
+
+.recipe-btn {
+  @apply absolute top-0 right-0 text-2xl p-5 rounded-tr-[40px] rounded-bl-[40px] bg-green-400 text-white transition-all duration-300 font-bold cursor-pointer;
+}
